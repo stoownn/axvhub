@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#07152d">
+<meta name="description" content="AXH — Al-Xorazmiy Vorislari: bilim, algoritmik tafakkur va kelajak texnologiyalari sari.">
+<title>AXH — Al-Xorazmiy Vorislari</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap');
+:root{--bg:#07152d;--panel:#0d2140;--panel2:#10294d;--text:#f4f7ff;--muted:#9db0ce;--cyan:#55e4e0;--gold:#f6c96b;--line:rgba(164,195,235,.15);--shadow:0 25px 80px #02091680}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:'DM Sans',sans-serif;overflow-x:hidden}a{color:inherit;text-decoration:none}button{font:inherit}.bg-grid{position:fixed;inset:0;pointer-events:none;z-index:-2;background-image:linear-gradient(rgba(117,164,218,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(117,164,218,.045) 1px,transparent 1px);background-size:54px 54px;mask-image:linear-gradient(to bottom,black,transparent 90%)}.glow{position:absolute;width:480px;height:480px;border-radius:50%;filter:blur(100px);opacity:.17;pointer-events:none;z-index:-1}.glow.one{background:#1acac8;top:80px;left:-220px}.glow.two{background:#4979ff;top:520px;right:-250px}
+nav{height:82px;display:flex;align-items:center;justify-content:space-between;max-width:1200px;margin:auto;padding:0 26px;border-bottom:1px solid var(--line)}.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.5px}.logo{width:42px;height:42px;border-radius:13px;background:linear-gradient(135deg,var(--cyan),#4389ff);display:grid;place-items:center;color:#06172e;font-family:Manrope;font-weight:900;font-size:17px;box-shadow:0 8px 28px #36c9cf40}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:2px;font-weight:600;margin-top:2px}.navlinks{display:flex;gap:29px;color:#b9c8df;font-size:13px}.navlinks a:hover{color:var(--cyan)}.nav-cta,.btn{border:0;border-radius:12px;padding:13px 18px;font-weight:800;font-size:13px;cursor:pointer;transition:.25s}.nav-cta,.btn.primary{background:var(--cyan);color:#062033;box-shadow:0 8px 25px #55e4e033}.nav-cta:hover,.btn:hover{transform:translateY(-3px);filter:brightness(1.07)}
+.hero{max-width:1200px;margin:auto;padding:88px 26px 78px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:50px;min-height:610px}.eyebrow{display:inline-flex;align-items:center;gap:9px;padding:8px 12px;border:1px solid #55e4e044;border-radius:99px;color:var(--cyan);font-size:11px;font-weight:800;letter-spacing:1.5px;background:#55e4e00b}.pulse{width:7px;height:7px;border-radius:50%;background:var(--cyan);box-shadow:0 0 0 5px #55e4e01e}.hero h1{font-family:Manrope,sans-serif;font-size:clamp(42px,5.5vw,72px);line-height:1.06;letter-spacing:-3px;margin:24px 0 20px}.hero h1 span{color:var(--cyan)}.hero p{color:var(--muted);font-size:16px;line-height:1.8;max-width:520px}.actions{display:flex;gap:12px;margin-top:30px;flex-wrap:wrap}.btn.secondary{background:#ffffff09;border:1px solid var(--line);color:#e7efff}.mini-note{display:flex;align-items:center;gap:10px;color:#8fa5c5;font-size:11px;margin-top:27px}.mini-note b{color:var(--gold)}
+.visual{position:relative;min-height:440px;display:grid;place-items:center}.orbit{position:absolute;border:1px solid #55e4e02b;border-radius:50%;width:390px;height:390px;animation:spin 35s linear infinite}.orbit:before,.orbit:after{content:"";position:absolute;width:10px;height:10px;border-radius:50%;background:var(--cyan);box-shadow:0 0 20px var(--cyan)}.orbit:before{top:52px;left:54px}.orbit:after{bottom:42px;right:64px;background:var(--gold);box-shadow:0 0 20px var(--gold)}@keyframes spin{to{transform:rotate(360deg)}}.core{width:270px;height:270px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#1c5274,#0b2342 65%,#07152d);border:1px solid #55e4e05c;box-shadow:0 0 100px #32d4d433,inset 0 0 40px #55e4e01c;position:relative}.core:before{content:"";position:absolute;inset:17px;border:1px dashed #55e4e055;border-radius:50%}.core-inner{text-align:center;z-index:1}.core .symbol{font-size:78px;line-height:1;color:var(--cyan);font-family:serif;text-shadow:0 0 35px #55e4e0aa}.core strong{display:block;font-family:Manrope;font-size:17px;letter-spacing:2px;margin-top:10px}.core small{color:var(--muted);font-size:10px;letter-spacing:2px}.float-card{position:absolute;background:#102849eF;border:1px solid var(--line);border-radius:14px;padding:13px 16px;box-shadow:var(--shadow);backdrop-filter:blur(12px);font-size:11px;color:var(--muted)}.float-card b{display:block;color:#fff;font-size:13px;margin-top:4px}.fc1{top:42px;right:0}.fc2{bottom:45px;left:0}.fc3{top:50%;right:-28px}
+.stats{max-width:1148px;margin:0 auto 80px;padding:0 26px;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.stat{padding:22px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(145deg,#10254499,#0b1b35aa)}.stat strong{font:800 27px Manrope;color:var(--cyan)}.stat span{display:block;color:var(--muted);font-size:11px;margin-top:5px}
+section.content{max-width:1200px;margin:0 auto;padding:50px 26px 75px}.section-top{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:30px}.kicker{color:var(--cyan);font-size:10px;font-weight:800;letter-spacing:2px}.section-top h2{font:800 clamp(27px,3vw,39px) Manrope;margin:9px 0 0;letter-spacing:-1px}.section-top p{color:var(--muted);font-size:13px;line-height:1.7;max-width:420px;margin:0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:linear-gradient(145deg,#112949,#0b1d38);border:1px solid var(--line);border-radius:19px;padding:25px;position:relative;overflow:hidden;transition:.25s}.card:hover{transform:translateY(-6px);border-color:#55e4e066;box-shadow:var(--shadow)}.card:after{content:"";position:absolute;width:130px;height:130px;border-radius:50%;background:#55e4e00a;right:-45px;top:-50px}.iconbox{width:46px;height:46px;border-radius:14px;background:#55e4e016;border:1px solid #55e4e033;display:grid;place-items:center;font-size:21px}.card h3{font:700 18px Manrope;margin:20px 0 9px}.card p{color:var(--muted);font-size:12px;line-height:1.75;min-height:64px}.tag{display:inline-block;color:var(--cyan);font-size:10px;font-weight:800;letter-spacing:1px;margin-top:13px}
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center;background:linear-gradient(110deg,#102a4b,#0b1b35);border:1px solid var(--line);border-radius:24px;padding:38px;margin-top:24px}.feature h3{font:800 29px Manrope;line-height:1.2;margin:12px 0}.feature p{color:var(--muted);font-size:13px;line-height:1.8}.code-window{background:#061326;border:1px solid #294669;border-radius:15px;overflow:hidden;box-shadow:var(--shadow)}.windowbar{padding:13px 16px;border-bottom:1px solid #ffffff12;display:flex;gap:6px}.dot{width:7px;height:7px;border-radius:50%;background:#ff6f72}.dot:nth-child(2){background:#f6c96b}.dot:nth-child(3){background:#55e4e0}.code{padding:22px;font:12px/2 monospace;color:#a8c0df}.code .cyan{color:#55e4e0}.code .gold{color:#f6c96b}.code .green{color:#8de5a4}
+.timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:34px}.step{padding:0 20px 0 0;position:relative}.step:before{content:"";height:1px;background:#315174;position:absolute;left:42px;right:0;top:17px}.step:last-child:before{display:none}.num{width:35px;height:35px;border-radius:50%;display:grid;place-items:center;background:#112c4d;border:1px solid #55e4e066;color:var(--cyan);font-weight:800;font-size:12px;position:relative}.step h4{font:700 14px Manrope;margin:17px 0 7px}.step p{color:var(--muted);font-size:11px;line-height:1.7}
+.quiz{background:linear-gradient(120deg,#123451,#102346);border:1px solid #55e4e044;border-radius:24px;padding:34px;display:grid;grid-template-columns:.8fr 1.2fr;gap:30px;align-items:center}.quiz h3{font:800 27px Manrope;margin:10px 0}.quiz p{color:var(--muted);font-size:12px;line-height:1.7}.question{background:#07172d;border:1px solid var(--line);border-radius:16px;padding:22px}.question strong{font-size:14px}.answers{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:17px}.answer{background:#ffffff08;border:1px solid var(--line);color:#dce8fa;text-align:left;padding:12px;border-radius:10px;cursor:pointer;font-size:12px}.answer:hover{border-color:var(--cyan);background:#55e4e010}.answer.correct{border-color:#5ee49c;background:#5ee49c18}.answer.wrong{border-color:#ff7777;background:#ff777718}.feedback{font-size:12px;color:var(--gold);margin-top:13px;min-height:18px}
+.cta{max-width:1148px;margin:10px auto 85px;padding:0 26px}.cta-inner{border-radius:23px;padding:40px;background:linear-gradient(105deg,#123b56,#14294d);border:1px solid #55e4e044;display:flex;justify-content:space-between;align-items:center;gap:25px}.cta h2{font:800 28px Manrope;margin:0 0 8px}.cta p{margin:0;color:var(--muted);font-size:12px}
+footer{border-top:1px solid var(--line);padding:28px 26px;color:#8197b8;font-size:11px}.foot{max-width:1148px;margin:auto;display:flex;justify-content:space-between;gap:15px;align-items:center}.foot b{color:#eaf3ff;letter-spacing:1px}
+.reveal{opacity:0;transform:translateY(18px);transition:.7s}.reveal.show{opacity:1;transform:none}
+@media(max-width:850px){.navlinks{display:none}.hero{grid-template-columns:1fr;padding-top:65px}.visual{min-height:390px}.stats{grid-template-columns:repeat(2,1fr)}.cards{grid-template-columns:1fr 1fr}.feature,.quiz{grid-template-columns:1fr}.timeline{grid-template-columns:repeat(2,1fr);row-gap:25px}.cta-inner{align-items:flex-start;flex-direction:column}}
+@media(max-width:560px){nav{height:70px}.nav-cta{padding:11px 13px;font-size:11px}.hero{padding:55px 20px 35px}.hero h1{letter-spacing:-2px}.visual{min-height:330px}.orbit{width:290px;height:290px}.core{width:215px;height:215px}.core .symbol{font-size:60px}.fc1{right:-3px;top:15px}.fc2{bottom:15px}.fc3{right:-5px}.stats{padding:0 20px;margin-bottom:45px}.stat{padding:16px}.stat strong{font-size:23px}section.content{padding:40px 20px 55px}.section-top{display:block}.section-top p{margin-top:13px}.cards{grid-template-columns:1fr}.card p{min-height:0}.feature{padding:24px}.timeline{grid-template-columns:1fr 1fr}.quiz{padding:24px}.answers{grid-template-columns:1fr}.cta{padding:0 20px}.cta-inner{padding:27px}.foot{flex-direction:column;align-items:flex-start}}
+</style>
+</head>
+<body>
+<div class="bg-grid"></div><div class="glow one"></div><div class="glow two"></div>
+<nav>
+ <a class="brand" href="#home"><div class="logo">AXH</div><div>AL-XORAZMIY VORISLARI<small>KNOWLEDGE • LOGIC • FUTURE</small></div></a>
+ <div class="navlinks"><a href="#yonalishlar">Yo‘nalishlar</a><a href="#loyiha">Loyiha</a><a href="#yol">Rivojlanish yo‘li</a><a href="#quiz">Mini test</a></div>
+ <a class="nav-cta" href="#quiz">Bilimingni sin a <span>↗</span></a>
+</nav>
+<main id="home">
+ <header class="hero">
+  <div>
+   <div class="eyebrow"><span class="pulse"></span> ILMGA ASOSLANGAN KELAJAK</div>
+   <h1>Buyuk meros.<br><span>Cheksiz imkoniyat.</span></h1>
+   <p>Al-Xorazmiy tafakkuridan ilhomlangan yangi avlod — mantiqiy fikrlaydigan, muammolarga yechim topadigan va kelajak texnologiyalarini yarata oladigan yoshlar safi.</p>
+   <div class="actions"><a class="btn primary" href="#yonalishlar">Kashf qilish <span>→</span></a><a class="btn secondary" href="#loyiha">Platforma haqida</a></div>
+   <div class="mini-note"><span>✦</span> <span><b>Bir g‘oya</b> — katta kashfiyotlarning boshlanishi.</span></div>
+  </div>
+  <div class="visual">
+   <div class="orbit"></div><div class="core"><div class="core-inner"><div class="symbol">خوارزمي</div><strong>AL-XORAZMIY</strong><small>ILM • MANTIQ • INNOVATSIYA</small></div></div>
+   <div class="float-card fc1">01 / THINK<b>Mustaqil fikrlash</b></div>
+   <div class="float-card fc2">02 / CREATE<b>Yangi g‘oyalar</b></div>
+   <div class="float-card fc3">03 / BUILD<b>Amaliy yechimlar</b></div>
+  </div>
+ </header>
+ <div class="stats reveal">
+  <div class="stat"><strong>01</strong><span>Ilm — taraqqiyot asosi</span></div><div class="stat"><strong>02</strong><span>Mantiq — to‘g‘ri yechim kaliti</span></div><div class="stat"><strong>03</strong><span>Ijod — yangi imkoniyatlar</span></div><div class="stat"><strong>∞</strong><span>O‘rganish uchun chegara yo‘q</span></div>
+ </div>
+ <section class="content" id="yonalishlar">
+  <div class="section-top reveal"><div><div class="kicker">BILIM XARITASI / 01</div><h2>Kelajak qaysi yo‘nalishda?</h2></div><p>G‘oyani bilimga, bilimni esa haqiqiy loyihaga aylantir. O‘zingga mos yo‘nalishni tanla va izlanishni boshlagin.</p></div>
+  <div class="cards">
+   <article class="card reveal"><div class="iconbox">⌘</div><h3>Dasturlash</h3><p>Muammolarni kod orqali hal qilish, veb-saytlar va foydali raqamli mahsulotlar yaratish.</p><span class="tag">CODE / CREATE</span></article>
+   <article class="card reveal"><div class="iconbox">∑</div><h3>Matematika</h3><p>Sonlar, mantiq va algoritmlar orqali murakkab masalalarga aniq yechim topish.</p><span class="tag">LOGIC / ANALYZE</span></article>
+   <article class="card reveal"><div class="iconbox">◈</div><h3>Sun’iy intellekt</h3><p>Ma’lumotlar bilan ishlash, aqlli tizimlar qanday o‘rganishi va qaror qabul qilishini tushunish.</p><span class="tag">AI / INNOVATE</span></article>
+   <article class="card reveal"><div class="iconbox">⚙</div><h3>Robototexnika</h3><p>Elektronika, mexanika va dasturlashni birlashtirib, harakatlanuvchi qurilmalar yasash.</p><span class="tag">BUILD / ENGINEER</span></article>
+   <article class="card reveal"><div class="iconbox">⌁</div><h3>Kiberxavfsizlik</h3><p>Raqamli olamni himoya qilish, xavfsiz tizimlar va mas’uliyatli internet madaniyati.</p><span class="tag">SECURE / PROTECT</span></article>
+   <article class="card reveal"><div class="iconbox">✧</div><h3>Ilmiy tadqiqot</h3><p>Savol berish, tajriba o‘tkazish va dalillarga asoslangan yangi xulosalar yaratish.</p><span class="tag">DISCOVER / PROVE</span></article>
+  </div>
+ </section>
+ <section class="content" id="loyiha">
+  <div class="feature reveal">
+   <div><div class="kicker">AXH DIGITAL LAB / 02</div><h3>Faqat o‘rganma.<br>O‘zing yarat!</h3><p>Al-Xorazmiy nomi algoritm va algebra tarixi bilan chambarchas bog‘liq. Bugun shu merosni davom ettirish — savol berish, tajriba qilish va foydali texnologiyalar yaratish demakdir.</p><a href="#yol" class="btn primary" style="display:inline-block;margin-top:12px">Yo‘l xaritasini ko‘r →</a></div>
+   <div class="code-window"><div class="windowbar"><i class="dot"></i><i class="dot"></i><i class="dot"></i></div><div class="code"><span class="cyan"># Katta natija kichik qadamdan boshlanadi</span><br><span class="gold">idea</span> = "Yaxshi savol"<br><span class="gold">knowledge</span> = learn(idea)<br><span class="gold">solution</span> = create(knowledge)<br><br><span class="green">if</span> solution:<br>&nbsp;&nbsp;share_with_world(solution)<br><br><span class="cyan"># Kelajak — bugun quriladi.</span><br><span class="green">print</span>("Salom, kelajak!")</div></div>
+  </div>
+ </section>
+ <section class="content" id="yol">
+  <div class="section-top reveal"><div><div class="kicker">SENING RIVOJLANISH YO‘LING / 03</div><h2>G‘oyadan natijagacha</h2></div><p>Buyuk ishlar izchil harakat bilan amalga oshadi. Har bir bosqichda o‘zingni sinab ko‘r.</p></div>
+  <div class="timeline reveal">
+   <div class="step"><div class="num">01</div><h4>Qiziqishni top</h4><p>O‘zingni qiziqtirgan muammoni tanla va savollar tuz.</p></div>
+   <div class="step"><div class="num">02</div><h4>Bilim to‘pla</h4><p>O‘rgan, izlan, manbalarni tekshir va tajriba qil.</p></div>
+   <div class="step"><div class="num">03</div><h4>Prototip yarat</h4><p>G‘oyangni kichik ishlaydigan loyiha shakliga keltir.</p></div>
+   <div class="step"><div class="num">04</div><h4>Ulash va rivojlantir</h4><p>Natijani taqdim et, fikr ol va yanada yaxshila.</p></div>
+  </div>
+ </section>
+ <section class="content" id="quiz">
+  <div class="quiz reveal">
+   <div><div class="kicker">AQLNI CHARXLASH / 04</div><h3>Al-Xorazmiy izidan fikrla!</h3><p>Qisqa savolga javob berib, algoritmik tafakkuringni sinab ko‘r. Har bir urinish — yangi tajriba.</p></div>
+   <div class="question"><strong>Algoritm nima?</strong><div class="answers"><button class="answer" data-correct="false">Kompyuterning tashqi qurilmasi</button><button class="answer" data-correct="true">Masalani yechish uchun aniq qadamlar ketma-ketligi</button><button class="answer" data-correct="false">Faqat dasturlash tili</button><button class="answer" data-correct="false">Internetdagi veb-sahifa</button></div><div class="feedback" aria-live="polite">Javobingni tanla — natija shu yerda chiqadi.</div></div>
+  </div>
+ </section>
+ <div class="cta reveal"><div class="cta-inner"><div><h2>Kelajak vorislari safida bo‘l!</h2><p>Bilimingni oshir. Savol ber. Yarat. O‘zgarishning bir qismiga aylan.</p></div><a class="btn primary" href="#home">Yuqoriga qaytish ↑</a></div></div>
+</main>
+<footer><div class="foot"><div><b>AXH / AL-XORAZMIY VORISLARI</b><div style="margin-top:6px">Ilmiy merosdan raqamli kelajak sari.</div></div><div>© 2026 · Ta’limiy loyiha konsepti</div></div></footer>
+<script>
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');observer.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+const answers=[...document.querySelectorAll('.answer')],feedback=document.querySelector('.feedback');
+answers.forEach(btn=>btn.addEventListener('click',()=>{answers.forEach(a=>{a.classList.remove('correct','wrong');a.disabled=true});if(btn.dataset.correct==='true'){btn.classList.add('correct');feedback.textContent='To‘g‘ri! Algoritm — masalani yechish uchun bajariladigan aniq qadamlar ketma-ketligi. Zo‘r!';}else{btn.classList.add('wrong');answers.find(a=>a.dataset.correct==='true').classList.add('correct');feedback.textContent='Yaxshi urinish! Yashil javobni eslab qol: algoritm — aniq qadamlar ketma-ketligi.';}setTimeout(()=>{answers.forEach(a=>{a.disabled=false;a.classList.remove('correct','wrong')});feedback.textContent='Yana bir bor urinib ko‘r!'},4200)}));
+</script>
+</body>
+</html>
